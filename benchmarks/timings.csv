@@ -1,0 +1,8 @@
+scene,source_file,input,execution_seconds,gain_db
+scene-01,Scene01_INT8_5s_00001_.mp4,Scene01_B_00001_.png,33.92,3
+scene-02,Scene01_INT8_5s_00002_.mp4,Scene02_start.png,22.33,6
+scene-03,Scene03_INT8_5s_00001_.mp4,Scene03_start.png,22.48,-10
+scene-04,Scene04_Inside_INT8_5s_00001_.mp4,Scene04_Inside_start.png,21.82,-8
+scene-05,Scene05_Inside_INT8_5s_00001_.mp4,Scene05_Inside_start.png,20.97,10
+scene-06,Scene06_Inside_INT8_5s_00001_.mp4,Scene06_Inside_start.png,21.10,5
+scene-07,Scene07_Inside_INT8_5s_00001_.mp4,Scene07_Inside_start.png,22.36,-8
